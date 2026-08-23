@@ -1,0 +1,9 @@
+# Core GUI & HTTP
+PySide6>=6.5.0
+requests>=2.31.0
+Pillow>=10.0.0
+
+# Speech Recognition & Text-To-Speech (Optional, with fallback support)
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.13
